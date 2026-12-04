@@ -2,6 +2,751 @@
   "leagueName": "Supper Club",
   "tournaments": [
     {
+      "date": "2026-12-02",
+      "season": 23,
+      "opponent": "OZBE",
+      "ourTurns": 21,
+      "ourGoals": 188,
+      "opponentTurns": 15,
+      "opponentGoals": 175,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 24
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 25
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "jallie",
+          "turnsTaken": 3,
+          "goals": 23
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 26
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "season": 23,
+      "opponent": "Romania FCMobile",
+      "ourTurns": 24,
+      "ourGoals": 243,
+      "opponentTurns": 24,
+      "opponentGoals": 262,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 27
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 26
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 36
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "season": 23,
+      "opponent": "TR-SADAKAT-FC",
+      "ourTurns": 24,
+      "ourGoals": 231,
+      "opponentTurns": 19,
+      "opponentGoals": 200,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 25
+        },
+        {
+          "name": "jallie",
+          "turnsTaken": 3,
+          "goals": 27
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 25
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "season": 23,
+      "opponent": "БРАТУХИ!Все свои",
+      "ourTurns": 24,
+      "ourGoals": 255,
+      "opponentTurns": 24,
+      "opponentGoals": 218,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 34
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "season": 23,
+      "opponent": "ZonePhra-in",
+      "ourTurns": 42,
+      "ourGoals": 471,
+      "opponentTurns": 48,
+      "opponentGoals": 453,
+      "possibleTurns": 48,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "stegosaurus",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 3,
+          "goals": 20
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 38
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "liii",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "jallie",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 35
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "season": 23,
+      "opponent": "UZBEK GOATS",
+      "ourTurns": 24,
+      "ourGoals": 233,
+      "opponentTurns": 24,
+      "opponentGoals": 271,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "jallie",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 25
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 24
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "season": 23,
+      "opponent": "SOVEREIGNS FC",
+      "ourTurns": 45,
+      "ourGoals": 493,
+      "opponentTurns": 35,
+      "opponentGoals": 345,
+      "possibleTurns": 48,
+      "players": [
+        {
+          "name": "Biophobic",
+          "turnsTaken": 3,
+          "goals": 42
+        },
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 38
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 3,
+          "goals": 23
+        },
+        {
+          "name": "stegosaurus",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "jallie",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "liii",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 38
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 33
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "season": 23,
+      "opponent": "KonohaLeague",
+      "ourTurns": 24,
+      "ourGoals": 256,
+      "opponentTurns": 24,
+      "opponentGoals": 240,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 30
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "season": 23,
+      "opponent": "Persian Gulf Cf",
+      "ourTurns": 24,
+      "ourGoals": 238,
+      "opponentTurns": 22,
+      "opponentGoals": 250,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 3,
+          "goals": 24
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 25
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 27
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 29
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "season": 22,
+      "opponent": "UNKNOWNS",
+      "ourTurns": 45,
+      "ourGoals": 486,
+      "opponentTurns": 48,
+      "opponentGoals": 510,
+      "possibleTurns": 48,
+      "players": [
+        {
+          "name": "Biophobic",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Bayernmaniac",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "liii",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "stegosaurus",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 29
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "season": 23,
+      "opponent": "JESUSGAMING1_AM",
+      "ourTurns": 24,
+      "ourGoals": 232,
+      "opponentTurns": 24,
+      "opponentGoals": 282,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 3,
+          "goals": 23
+        },
+        {
+          "name": "logic-dk",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 27
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 31
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "season": 23,
+      "opponent": "Фабрика Футбола",
+      "ourTurns": 24,
+      "ourGoals": 264,
+      "opponentTurns": 23,
+      "opponentGoals": 245,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "Biophobic",
+          "turnsTaken": 3,
+          "goals": 36,
+          "memberExited": true
+        },
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "liii",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 31
+        }
+      ]
+    },
+    {
       "date": "2026-11-18",
       "season": 23,
       "opponent": "JESUSGAMING1_AM",
@@ -2997,8 +3742,7 @@
         {
           "name": "iMakMak",
           "turnsTaken": 3,
-          "goals": 35,
-          "memberExited": true
+          "goals": 35
         },
         {
           "name": "Logic-dk",
