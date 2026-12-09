@@ -2,6 +2,306 @@
   "leagueName": "Supper Club",
   "tournaments": [
     {
+      "date": "2026-12-07",
+      "season": 23,
+      "opponent": "BGA LEGACY",
+      "ourTurns": 44,
+      "ourGoals": 472,
+      "opponentTurns": 48,
+      "opponentGoals": 480,
+      "possibleTurns": 48,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "jalile",
+          "turnsTaken": 2,
+          "goals": 22
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "kindplayer",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 27
+        },
+        {
+          "name": "AmIN",
+          "turnsTaken": 3,
+          "goals": 23
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 33
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "season": 23,
+      "opponent": "ELITE FOOTBALL",
+      "ourTurns": 24,
+      "ourGoals": 244,
+      "opponentTurns": 21,
+      "opponentGoals": 218,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "jalile",
+          "turnsTaken": 3,
+          "goals": 20
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 30
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "season": 23,
+      "opponent": "PLAYERSSK_.",
+      "ourTurns": 21,
+      "ourGoals": 191,
+      "opponentTurns": 17,
+      "opponentGoals": 164,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Pach",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 32
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "season": 23,
+      "opponent": "Bharatiya Champs",
+      "ourTurns": 21,
+      "ourGoals": 217,
+      "opponentTurns": 24,
+      "opponentGoals": 262,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "jalile",
+          "turnsTaken": 3,
+          "goals": 27
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 28
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "season": 23,
+      "opponent": "BIZZOS champion",
+      "ourTurns": 21,
+      "ourGoals": 226,
+      "opponentTurns": 21,
+      "opponentGoals": 232,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 33
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "season": 23,
       "opponent": "OZBE",
@@ -37,7 +337,7 @@
           "goals": 29
         },
         {
-          "name": "jallie",
+          "name": "jalile",
           "turnsTaken": 3,
           "goals": 23
         },
@@ -141,7 +441,7 @@
           "goals": 25
         },
         {
-          "name": "jallie",
+          "name": "jalile",
           "turnsTaken": 3,
           "goals": 27
         },
@@ -275,7 +575,7 @@
           "goals": 0
         },
         {
-          "name": "jallie",
+          "name": "jalile",
           "turnsTaken": 3,
           "goals": 33
         },
@@ -322,7 +622,7 @@
           "goals": 30
         },
         {
-          "name": "jallie",
+          "name": "jalile",
           "turnsTaken": 3,
           "goals": 29
         },
@@ -404,7 +704,7 @@
           "goals": 36
         },
         {
-          "name": "jallie",
+          "name": "jalile",
           "turnsTaken": 3,
           "goals": 30
         },
@@ -662,7 +962,7 @@
           "goals": 23
         },
         {
-          "name": "logic-dk",
+          "name": "Logic-dk",
           "turnsTaken": 3,
           "goals": 28
         },
