@@ -2,6 +2,110 @@
   "leagueName": "Supper Club",
   "tournaments": [
     {
+      "date": "2026-12-09",
+      "season": 23,
+      "opponent": "ULTRAS INDONESIA",
+      "ourTurns": 21,
+      "ourGoals": 223,
+      "opponentTurns": 24,
+      "opponentGoals": 262,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "AmIN",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 0,
+          "goals": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "season": 23,
+      "opponent": "Bangchak 12",
+      "ourTurns": 24,
+      "ourGoals": 255,
+      "opponentTurns": 21,
+      "opponentGoals": 219,
+      "possibleTurns": 24,
+      "players": [
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 27
+        },
+        {
+          "name": "kindplayer",
+          "turnsTaken": 3,
+          "goals": 27
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 27
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "season": 23,
       "opponent": "BGA LEGACY",
