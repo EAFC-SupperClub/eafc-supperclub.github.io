@@ -2,6 +2,98 @@
   "leagueName": "Supper Club",
   "tournaments": [
     {
+      "date": "2026-12-10",
+      "season": 23,
+      "opponent": "FC BROWN CLAN",
+      "ourTurns": 46,
+      "ourGoals": 483,
+      "opponentTurns": 45,
+      "opponentGoals": 492,
+      "possibleTurns": 48,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "LyMęrīnø-537",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "stegosaurus",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 1,
+          "goals": 10
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "jalile",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "AmIN",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "kindplayer",
+          "turnsTaken": 3,
+          "goals": 31
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "season": 23,
       "opponent": "ULTRAS INDONESIA",
