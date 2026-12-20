@@ -2,6 +2,282 @@
   "leagueName": "Supper Club",
   "tournaments": [
     {
+      "date": "2026-12-19",
+      "season": 24,
+      "opponent": "ETL",
+      "ourTurns": 45,
+      "ourGoals": 455,
+      "opponentTurns": 39,
+      "opponentGoals": 428,
+      "possibleTurns": 48,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "LyMęrīnø-537",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 3,
+          "goals": 22
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 29
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 24
+        },
+        {
+          "name": "kindplayer",
+          "turnsTaken": 3,
+          "goals": 19
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 27
+        },
+        {
+          "name": "ASHRAFI",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "AmIN",
+          "turnsTaken": 0,
+          "goals": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "season": 24,
+      "opponent": "LEG -> TGR",
+      "ourTurns": 45,
+      "ourGoals": 461,
+      "opponentTurns": 48,
+      "opponentGoals": 503,
+      "possibleTurns": 48,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "Chris_pro",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "LyMęrīnø-537",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "ARES",
+          "turnsTaken": 3,
+          "goals": 34
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 26
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 28
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 31
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 37
+        },
+        {
+          "name": "Logic-dk",
+          "turnsTaken": 3,
+          "goals": 24
+        },
+        {
+          "name": "kindplayer",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "ASHRAFI",
+          "turnsTaken": 3,
+          "goals": 25
+        },
+        {
+          "name": "AmIN",
+          "turnsTaken": 3,
+          "goals": 28
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "season": 24,
+      "opponent": "THETA LEAGUE",
+      "ourTurns": 39,
+      "ourGoals": 409,
+      "opponentTurns": 33,
+      "opponentGoals": 350,
+      "possibleTurns": 48,
+      "players": [
+        {
+          "name": "jkjjj",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Panki",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "Pablito",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "iMakMak",
+          "turnsTaken": 3,
+          "goals": 36
+        },
+        {
+          "name": "LyMęrīnø-537",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "PachonOFC",
+          "turnsTaken": 3,
+          "goals": 27
+        },
+        {
+          "name": "club_africain",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "stegosaurus",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Gdog",
+          "turnsTaken": 3,
+          "goals": 35
+        },
+        {
+          "name": "goroblack",
+          "turnsTaken": 3,
+          "goals": 30
+        },
+        {
+          "name": "Speedo1",
+          "turnsTaken": 3,
+          "goals": 24
+        },
+        {
+          "name": "Fc-Amine-Dz",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "Pogboom",
+          "turnsTaken": 3,
+          "goals": 32
+        },
+        {
+          "name": "jalile",
+          "turnsTaken": 0,
+          "goals": 0
+        },
+        {
+          "name": "aryanXD",
+          "turnsTaken": 3,
+          "goals": 33
+        },
+        {
+          "name": "AmIN",
+          "turnsTaken": 3,
+          "goals": 29
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "season": 23,
       "opponent": "LOBBERS SC",
@@ -8527,8 +8803,7 @@
           "teamOVR": 126,
           "turnsTaken": 0,
           "goals": 0,
-          "signedUp": true,
-          "lastLoginDays": 0
+          "memberExited": true
         },
         {
           "name": "Gdog",
