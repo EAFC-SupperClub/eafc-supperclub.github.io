@@ -9459,8 +9459,7 @@
           "teamOVR": 124,
           "turnsTaken": 0,
           "goals": 0,
-          "signedUp": true,
-          "lastLoginDays": 0
+          "memberExited": true
         }
       ]
     },
